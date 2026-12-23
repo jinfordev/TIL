@@ -1,0 +1,5 @@
+{
+  "format": "YYYY-MM-DD(ddd)",
+  "folder": "01 Daily",
+  "template": "00Template/Daily 템플릿.md"
+}
